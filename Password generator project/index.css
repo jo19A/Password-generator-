@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Dark background for entire page*/
+body{
+    background:#1c1c1c;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:#1f2937;
+    padding:60px 50px;
+    width:550px;
+}
+
+h1{
+    color:#fff;
+    font-size:42px;
+    line-height:1.1;
+}
+
+h1 span{
+    color:#4ADF86;
+}
+
+p{
+    margin-top:15px;
+    color:#d5d4d8;
+    font-size:20px;
+}
+
+/* Green button styling */
+button{
+    margin-top:50px;
+    padding:12px 20px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    background:#10b981;
+    color:white;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0ea76d;
+}
+
+hr{
+    margin:35px 0;
+    border:none;
+    height:1px;
+    background:#344154;
+}
+
+.passwords{
+    display:flex;
+    justify-content:space-between;
+}
+
+/* Password display boxes */
+.password-box{
+    width:210px;
+    height:40px;
+    background:#273549;
+    border-radius:6px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#55f991;
+    font-size:16px;
+    overflow:hidden;
+}
